@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="I0kiRageeEWztwW6OVoofw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="uibank.uipath.com/loans/detailView/true/68e76b42e1f52a004abccd90/3/20000/4/32/300000/someone@sample.com" CVScreenId="e74e866e-c773-4a43-962f-b0b38afef299" CvType="AnyWordGroup" DesignTimeRectangle="600, 405, 234, 23" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='quoteID' tag='SPAN' type='' class='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="a2caaf8f-a32c-4036-a3d1-fcde2abab30d" ScopeSelectorArgument="&lt;html app='msedge.exe' title='UiBank-Loan details' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="e74e866e-c773-4a43-962f-b0b38afef299" CvTextArea="524, 381, 319, 20" CvTextArgument="Email Address: someone@sample.com" CvType="Text" DesignTimeRectangle="440, 381, 487, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='H5' type='' class='text-white' aaname='Email Address: ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Email Address: someone@sample.com' /&gt;" Guid="8fee328d-8f1c-43de-8d2e-c4625992266e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="927497e0b5cdf11b06f144827705e848.png" xmlns="">0wT15cMZijkWJqIEu3cPBpg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

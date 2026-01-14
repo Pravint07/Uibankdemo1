@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Sorry, at this time you…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ydaQ3tCQTkKdgUa-E_eedw",
+  "Reference": "0WWCr8FMwkisWPI3_l7Auw/ydaQ3tCQTkKdgUa-E_eedw",
+  "ParentRef": "0WWCr8FMwkisWPI3_l7Auw/OMKw8R95RUGcG6_gjsYlhw",
+  "Created": "2025-09-19T07:05:58.0593658Z",
+  "Updated": "2025-09-19T07:05:58.0593658Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

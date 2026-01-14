@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Edge UiBank-Loan result",
+  "Type": "App",
+  "Id": "bhd36s1NBkepAzqlS09llA",
+  "Reference": "0WWCr8FMwkisWPI3_l7Auw/bhd36s1NBkepAzqlS09llA",
+  "Created": "2025-09-19T06:58:50.2986952Z",
+  "Updated": "2025-09-19T06:58:50.2986952Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

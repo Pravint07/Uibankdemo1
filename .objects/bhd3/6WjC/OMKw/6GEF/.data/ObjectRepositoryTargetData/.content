@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VbebXUNx50KqnwFX_HrWKg" Reference="0WWCr8FMwkisWPI3_l7Auw/6GEFmlCIiUq2CNJP1iwL4w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="uibank.uipath.com/loans/result/68ccfcba92a9dc3fc31d34f4/7/true" CVScreenId="76bdfc9c-7dfc-42af-9dc1-e43bd1113b50" DesignTimeRectangle="269, 301, 829, 46" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H1' aaname=' Congrats! ' innertext=' Congrats! ' /&gt;" Guid="0ca7cb06-3578-4210-9746-6227f747ec81" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='UiBank-Loan result' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="190146b636f709e5079964bed1cdf6d8.png" xmlns="">0qOAzrrfwj0umXu55Kd9AnA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

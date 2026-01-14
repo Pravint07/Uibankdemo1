@@ -1,0 +1,6 @@
+{
+  "Name": "Ui_Bank_workflow",
+  "ProjectType": "Process",
+  "Description": "Ui_Bank_workflow",
+  "MainFile": "Workflow\\ApplyLoan_Workflow.xaml"
+}

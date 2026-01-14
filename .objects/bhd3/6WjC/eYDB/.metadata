@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge UiBank-Loan Home",
+  "Type": "Screen",
+  "Id": "eYDByNJgXkaFc_2yAlXbAA",
+  "Reference": "0WWCr8FMwkisWPI3_l7Auw/eYDByNJgXkaFc_2yAlXbAA",
+  "ParentRef": "0WWCr8FMwkisWPI3_l7Auw/6WjC8yXimEWUMP9vOWIJlA",
+  "Created": "2025-10-09T07:33:19.1403572Z",
+  "Updated": "2025-10-09T07:33:19.1403572Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
